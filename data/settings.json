@@ -1,0 +1,74 @@
+{
+  "backdata_filters": {
+    "action_types": [
+      "New Signal",
+      "Continue 1",
+      "Continue 2",
+      "Continue 3",
+      "Continue 4",
+      "Continue 5",
+      "Continue 6",
+      "Continue 7",
+      "Continue 8",
+      "Continue 9",
+      "Continue 10"
+    ],
+    "band": "All",
+    "change_op": "none",
+    "change_val": "0",
+    "level": "All",
+    "openlow": "All",
+    "relvol_op": "none",
+    "relvol_val": "1",
+    "rsi_op": "none",
+    "rsi_val": "50",
+    "scan_from": "",
+    "scan_to": "",
+    "symbol": "zentec"
+  },
+  "export": {
+    "scope": "filtered",
+    "symbol_format": "plain"
+  },
+  "filters": {
+    "action_types": [
+      "New Signal",
+      "Continue 1",
+      "Continue 2",
+      "Continue 3",
+      "Continue 4",
+      "Continue 5",
+      "Continue 6",
+      "Continue 7",
+      "Continue 8",
+      "Continue 9",
+      "Continue 10"
+    ],
+    "band": "Above Band",
+    "change_op": ">=",
+    "change_val": "1.5",
+    "level": "Any",
+    "openlow": "Yes",
+    "relvol_op": "none",
+    "relvol_val": "1",
+    "rsi_op": "none",
+    "rsi_val": "50",
+    "scan_from": "",
+    "scan_to": "",
+    "symbol": ""
+  },
+  "scan_setup": {
+    "change_vs_prev_close": true,
+    "flag_setups": false,
+    "level_buffer": "0",
+    "level_confirm": false,
+    "lookback_days": "0",
+    "rsi_period": "2",
+    "scan_1m": true,
+    "scan_5m": false,
+    "scan_60m": false,
+    "scan_interval": "60",
+    "setup_proximity": "1",
+    "workers": "1"
+  }
+}
