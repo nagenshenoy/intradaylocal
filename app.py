@@ -11,6 +11,7 @@ from __future__ import annotations
 import datetime as dt
 import os
 from pathlib import Path
+from app_queries_addon import create_queries_blueprint
 
 from flask import Flask, Response, jsonify, render_template, request
 
@@ -290,6 +291,19 @@ def create_app(engine: ScannerEngine | None = None, bundled_path: Path | None = 
             row_order=row_order, row_limit=row_limit,
             rows=picked[::-1],                                # newest first, the way the table lists them
         )
+
+
+    app.register_blueprint(
+        create_queries_blueprint(
+            store,
+                TAB_DEFS,
+                ACTION_TYPES,
+                SYMBOL_FORMATS,
+                parse_filters,
+                filter_results,
+                results_to_csv,
+        )
+)
 
     @app.get("/api/backdata/export")
     def backdata_export():

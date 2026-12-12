@@ -208,6 +208,8 @@ SETTINGS_SECTIONS: dict[str, set[str]] = {
     "export": _EXPORT_KEYS,
     "backdata_filters": _FILTER_KEYS,
     "backdata_export": _EXPORT_KEYS,
+    "queries_filters": _FILTER_KEYS,
+    "queries_export": _EXPORT_KEYS,
 }
 
 

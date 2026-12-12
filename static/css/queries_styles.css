@@ -1,0 +1,26 @@
+/* Append to static/css/app.css (and add input[type="time"] to the existing
+   input[type="text"], input[type="number"], select rule) */
+
+input[type="time"] {
+  background: var(--bg-secondary); color: var(--text-primary);
+  border: 1px solid var(--border-bright); border-radius: var(--radius);
+  font-family: var(--font-mono); font-size: 12px; padding: 6px 8px; min-width: 0;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  color-scheme: dark;
+}
+body.light input[type="time"] { color-scheme: light; }
+
+.kpi-strip-7 { grid-template-columns: repeat(7, 1fr); }
+@media (max-width: 1200px) { .kpi-strip-7 { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 768px) { .kpi-strip-7 { grid-template-columns: repeat(2, 1fr); } }
+
+.query-builder-body { display: flex; flex-direction: column; gap: 16px; padding: 16px; }
+.query-top-row { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: flex-end; }
+.query-type-field { flex: 1 1 320px; max-width: 520px; }
+.query-windows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.query-window {
+  background: var(--bg-secondary); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 12px 14px; display: flex; flex-direction: column; gap: 10px;
+}
+.query-window-row { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: flex-end; }
+@media (max-width: 960px) { .query-windows { grid-template-columns: 1fr; } }
